@@ -9,4 +9,4 @@
  */
 export const SITE_URL = 'https://www.elatogroups.in'
 export const SITE_NAME = 'ELATŌ'
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.png`
